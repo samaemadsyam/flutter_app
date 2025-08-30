@@ -1,0 +1,29 @@
+name: onboarding_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  lottie: ^2.3.2
+  cupertino_icons: ^1.0.8
+  flutter_application_1: ^0.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  assets:
+    - images/image.png
+    - images/image1.jpg
+    - images/image2.jpg
+    - images/image3.jpg
+
+
